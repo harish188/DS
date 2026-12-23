@@ -14,12 +14,12 @@ Do students with internet at home get higher final grades (G3)?
 5. Ran a t-test comparing G3 for students with and without internet.
 
 ## Findings
-1. ___ (your internet line)
-2. ___ (your failures line)
-3. ___ (your G1/G2 leakage line)
+1. **Internet:** students with internet at home average 11.7 in G3, vs 10.7 without (299 vs 58 students).
+2. **Past failures:** the clearest link of all. Students with 0 past failures average 11.9, while those with 3 average 8.3 (correlation -0.29).
+3. **Leakage:** G1 and G2 correlate with G3 at 0.89 and 0.97, so they nearly give away the final grade. A model predicting G3 should leave them out.
 
 ## t-test result
-___ (your "Result" line from step 5)
+The 1.0 point gap is unlikely to be luck (Welch t-test, p = 0.027). Students with internet at home score higher on average, though this doesn't prove internet causes it.
 
 ## Caution
 These are links, not causes. Students with internet may also have more support at home.
